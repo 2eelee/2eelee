@@ -14,18 +14,23 @@ Games, tools, and whatever catches my interest.
 
 ### Lately...
 
-**KRAFTON JUNGLE · Game Tech Lab**
+**KRAFTON JUNGLE · Game Tech Lab** <sub>2026.08 – 2026.12</sub>
 
-Learning game engine development through team projects.  
-Currently exploring rendering, editor tools, and UI.
+Built a C++ / Direct3D 11 engine over 14 weeks with a new team each week,  
+and finished two games on it with Lua.  
+Worked on rendering, editor tools, collision, animation, and gameplay UI.
+
+[Weekly work archive ↗](https://github.com/2eelee/GameTechLab-Archive) <sub>(in Korean)</sub>
 
 <br>
 
 <div align="center">
 
-<img src="./assets/profile/engine-blurred.png" width="100%" alt="Game engine editor preview">
+<a href="https://github.com/2eelee/GameTechLab-Archive">
+<img src="./assets/profile/gametechlab-final.webp" width="100%" alt="Battle scene from the final game built on the team engine">
+</a>
 
-<sub>ENGINE & EDITOR DEVELOPMENT · 2026</sub>
+<sub>FINAL GAME ON OUR ENGINE · 2026</sub>
 
 </div>
 
