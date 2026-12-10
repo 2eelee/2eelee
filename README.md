@@ -1,7 +1,6 @@
 <div align="center">
 
-# 유현서 · Hyunseo Yoo
-
+# 유현서
 <sub>✦ GAME PROGRAMMING · C++ · DIRECT3D 11</sub>
 
 <br>
