@@ -16,11 +16,10 @@ Games, tools, and whatever catches my interest.
 
 **KRAFTON JUNGLE · Game Tech Lab** <sub>2026.08 – 2026.12</sub>
 
-Built a C++ / Direct3D 11 engine over 14 weeks with a new team each week,  
-and finished two games on it with Lua.  
-Worked on rendering, editor tools, collision, animation, and gameplay UI.
+매주 다른 팀과 함께 C++와 Direct3D 11로 자체 엔진을 개발했고, 이 엔진과 Lua를 사용해서 게임 두 개를 완성했습니다.  
+팀 프로젝트에서는 주로 렌더링, 에디터 도구, 충돌 처리, 애니메이션, 게임 UI를 구현했습니다.
 
-[Weekly work archive ↗](https://github.com/2eelee/GameTechLab-Archive) <sub>(in Korean)</sub>
+[Weekly work archive ↗](https://github.com/2eelee/GameTechLab-Archive)
 
 <br>
 
@@ -53,7 +52,7 @@ Worked on rendering, editor tools, collision, animation, and gameplay UI.
 
 <sub>✦ GAME · PERSONAL · RELEASED</sub>
 
-A turn-based tactics game about reading enemy attack patterns and turning them against each other as you climb a tower.
+플레이어가 탑을 오르면서 적의 공격 패턴을 파악하고, 그 공격이 다른 적에게 맞도록 유도하는 턴제 전술 게임입니다.
 
 [Play in Browser ↗](https://pattern-breaker-ft4t.netlify.app/run6/)
 
@@ -74,9 +73,9 @@ A turn-based tactics game about reading enemy attack patterns and turning them a
 
 <sub>✦ PERSONAL · RELEASED</sub>
 
-A small Windows desktop widget for organizing tasks.
+할 일을 중요도와 긴급도에 따라 정리하는 작은 Windows 데스크톱 위젯입니다.
 
-Made it because I needed one.
+제가 직접 사용하려고 만들었습니다.
 
 [Download ↗](https://github.com/2eelee/eisenhower-matrix-widget/releases/tag/v0.1.0) · [Source ↗](https://github.com/2eelee/eisenhower-matrix-widget)
 
@@ -97,9 +96,9 @@ Made it because I needed one.
 
 <sub>✦ TWO-PERSON TEAM · RELEASED</sub>
 
-A day-trip planning app for arranging places and exploring routes more freely.
+방문할 장소를 자유롭게 배치하고 이동 경로를 비교하면서 당일치기 여행을 계획하는 앱입니다.
 
-Developed with a planner for a competition.
+공모전에 참가하기 위해 기획자 한 명과 함께 개발했습니다.
 
 [Visit App ↗](https://openroute-zeta.vercel.app/)
 
@@ -120,7 +119,7 @@ Developed with a planner for a competition.
 
 <sub>✧ GAME · TEAM PROJECT</sub>
 
-A multiplayer PvE raid game featuring customizable drones, shared equipment, and cooperative boss fights.
+플레이어들이 각자 드론을 원하는 대로 구성하고 장비를 공유하면서, 협동하여 보스와 싸우는 멀티플레이 PvE 레이드 게임입니다.
 
 [Repository ↗](https://github.com/2eelee/drone-raid)
 
