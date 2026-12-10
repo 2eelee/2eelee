@@ -1,10 +1,8 @@
 <div align="center">
 
-# Hi, I'm Hyunseo.
+# 유현서 · Hyunseo Yoo
 
-Games, tools, and whatever catches my interest.
-
-<sub>building things · figuring things out · making them better</sub>
+<sub>✦ GAME PROGRAMMING · C++ · DIRECT3D 11</sub>
 
 <br>
 
