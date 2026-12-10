@@ -16,8 +16,8 @@ Games, tools, and whatever catches my interest.
 
 **KRAFTON JUNGLE · Game Tech Lab** <sub>2026.08 – 2026.12</sub>
 
-매주 팀을 바꿔 가며 C++와 Direct3D 11로 게임 엔진을 만들었고, 그 엔진과 Lua로 게임 두 편을 완성했습니다.  
-렌더링과 에디터 도구, 충돌 처리, 애니메이션, 게임 UI를 주로 맡았습니다.
+매주 팀을 바꿔 가며 C++와 Direct3D 11로 게임 엔진을 만들었고, 9주차와 15주차에는 이 자체 엔진으로 게임을 완성했습니다.  
+렌더링과 에디터부터 충돌, 애니메이션, 게임 UI까지 주마다 다른 기능을 맡아 구현했습니다.
 
 [Weekly work archive ↗](https://github.com/2eelee/GameTechLab-Archive)
 
