@@ -16,8 +16,9 @@ Games, tools, and whatever catches my interest.
 
 **KRAFTON JUNGLE · Game Tech Lab** <sub>2026.08 – 2026.12</sub>
 
-매주 팀을 바꿔 가며 C++와 Direct3D 11로 게임 엔진을 만들었고, 9주차와 15주차에는 이 자체 엔진으로 게임을 완성했습니다.  
-렌더링 · 에디터 · 충돌 · 애니메이션 · 게임 UI
+<sub>✦ RENDERING · EDITOR · COLLISION · ANIMATION · GAMEPLAY UI</sub>
+
+매주 팀을 바꿔 가며 C++와 Direct3D 11로 게임 엔진을 만들었고, 9주차와 15주차에는 이 자체 엔진으로 게임을 완성했습니다.
 
 [Weekly work archive ↗](https://github.com/2eelee/GameTechLab-Archive)
 
@@ -40,7 +41,7 @@ Games, tools, and whatever catches my interest.
 
 <sub>✦ GAME · PERSONAL · RELEASED</sub>
 
-적의 공격을 다른 적에게 돌려주며 탑을 오르는 턴제 전술 게임
+적의 공격을 역이용하는 턴제 전술 게임
 
 [Play in Browser ↗](https://pattern-breaker-ft4t.netlify.app/run6/)
 
@@ -61,7 +62,7 @@ Games, tools, and whatever catches my interest.
 
 <sub>✦ PERSONAL · RELEASED</sub>
 
-할 일을 중요도와 긴급도로 나눠 보는 Windows 데스크톱 위젯
+할 일을 우선순위별로 나눠 보는 Windows 위젯
 
 [Download ↗](https://github.com/2eelee/eisenhower-matrix-widget/releases/tag/v0.1.0) · [Source ↗](https://github.com/2eelee/eisenhower-matrix-widget)
 
@@ -80,11 +81,9 @@ Games, tools, and whatever catches my interest.
 
 **오늘루트 · Today Route**
 
-<sub>✦ TWO-PERSON TEAM · RELEASED</sub>
+<sub>✦ TWO-PERSON TEAM · CONTEST · RELEASED</sub>
 
-가고 싶은 곳을 자유롭게 배치해 하루 여행 경로를 짜는 앱
-
-기획자와 둘이 공모전에 출품
+하루 여행 동선을 자유롭게 짜는 앱
 
 [Visit App ↗](https://openroute-zeta.vercel.app/)
 
@@ -105,7 +104,7 @@ Games, tools, and whatever catches my interest.
 
 <sub>✧ GAME · TEAM PROJECT</sub>
 
-각자 꾸민 드론으로 보스를 함께 공략하는 멀티플레이 PvE 레이드 게임
+드론을 꾸며 함께 싸우는 협동 레이드 게임
 
 [Repository ↗](https://github.com/2eelee/drone-raid)
 
